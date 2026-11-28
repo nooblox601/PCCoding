@@ -1,85 +1,97 @@
 # PCCoding
 
-**PCCoding** é um assistente de inteligência artificial local desenvolvido para ajudar com programação, criação de códigos e conversas diretamente no seu computador.
+**PCCoding** é um assistente de inteligência artificial local desenvolvido para ajudar com programação, criação de códigos, comandos e conversas utilizando modelos de IA através do Ollama.
 
-O projeto utiliza o [Ollama](https://ollama.com/) para executar modelos de IA localmente, sem depender de serviços pagos de inteligência artificial.
+O projeto possui duas interfaces: uma versão para terminal Windows (`.BAT`) e uma versão Web.
 
-## Recursos
+## Versões
 
-- 💬 **Chat com IA:** converse com o modelo local.
-- 💻 **Programação:** obtenha ajuda para criar e entender códigos.
-- ⚙️ **Assistente de comandos:** auxílio com comandos do sistema.
-- 🎨 **Geração de imagens:** integração planejada com Stable Diffusion.
-- 🌐 **Interface Web:** interface moderna inspirada em assistentes de IA.
-- 🔒 **Execução local:** utiliza o Ollama instalado no computador.
+### 1. PCCoding BAT
 
-## Requisitos
+<badge color="success">Windows</badge>
 
-- Windows 10 ou superior.
-- [Ollama](https://ollama.com/).
-- Python (para executar o servidor da interface web).
-- Modelo de IA compatível com Ollama.
+Versão executada diretamente pelo terminal do Windows.
 
-## Instalação
+**Recursos:**
+- Chat com inteligência artificial.
+- Code Creator para criação de códigos.
+- Command Assistant para auxiliar com comandos.
+- Image Generator com integração ao Stable Diffusion.
+- Configurações personalizáveis.
+- Confirmação antes de executar comandos.
 
-### 1. Instale o Ollama
+**Como executar:**
 
-Baixe e instale:
+1. Instale o [Ollama](https://ollama.com/).
+2. Baixe o modelo:
 
-https://ollama.com/download
-
-### 2. Baixe o modelo
-
-Abra o terminal e execute:
-
-```bash
+```bat
 ollama pull qwen3.5:4b
 ```
 
-### 3. Inicie o Ollama
+3. Extraia os arquivos do PCCoding.
+4. Execute `PCCoding.bat`.
 
-Certifique-se de que o Ollama esteja funcionando no computador.
+### 2. PCCoding Web
 
-## Executando a versão Web
+<badge color="info">Web</badge>
 
-Abra o terminal na pasta do projeto e execute:
+Versão com interface gráfica moderna, desenvolvida em HTML, CSS e JavaScript.
+
+**Recursos:**
+- Interface inspirada em assistentes modernos de IA.
+- Chat integrado ao Ollama.
+- Seleção de modelo.
+- Histórico de conversas armazenado localmente.
+- Layout responsivo.
+- Menu de ferramentas.
+
+**Como executar:**
+
+Na pasta da versão Web, execute:
 
 ```bash
 python -m http.server 8000
 ```
 
-Depois, acesse:
+Abra o navegador e acesse:
 
 ```text
 http://localhost:8000
 ```
 
-## Estrutura do projeto
+## Requisitos
+
+| Requisito | Utilização |
+|---|---|
+| Windows 10 ou superior | Versão BAT |
+| Ollama | Inteligência artificial |
+| Python | Servidor da versão Web |
+| Navegador moderno | Interface Web |
+| Stable Diffusion | Geração de imagens na versão BAT |
+
+## Modelo padrão
+
+O modelo configurado inicialmente é:
+
+```text
+qwen3.5:4b
+```
+
+Para instalá-lo:
+
+```bash
+ollama pull qwen3.5:4b
+```
+
+## Estrutura dos projetos
+
+**Versão BAT:**
 
 ```text
 PCCoding/
-├── index.html
-├── style.css
-├── app.js
-└── README.md
-```
-
-## Tecnologias
-
-- HTML5
-- CSS3
-- JavaScript
-- Ollama
-- Python
-
-## Objetivo
-
-O objetivo do PCCoding é oferecer uma alternativa gratuita e local para auxiliar desenvolvedores, estudantes e entusiastas de programação.
-
-## Desenvolvido por
-
-**Nooblox Studios**
-
----
-
-*PCCoding — Your local AI coding assistant.*
+├── PCCoding.bat
+├── PCCoding.ps1
+├── settings.ps1
+├── README.txt
+├── workspace
